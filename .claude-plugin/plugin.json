@@ -1,6 +1,6 @@
 {
   "name": "claude-tidy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "작업을 마칠 때 빠진 커밋, 문서, 이슈 처리를 확인하고 다음 세션에 넘길 내용을 정리합니다.",
   "author": { "name": "JeongUk Park", "url": "https://github.com/jeongph" },
   "homepage": "https://github.com/jeongph/claude-tidy",
