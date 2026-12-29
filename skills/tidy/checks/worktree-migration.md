@@ -8,12 +8,13 @@ description: 워크트리 삭제 시 유실될 비추적 문서의 원본 이관
 현재 디렉토리가 git **워크트리**면 수행한다:
 
 ```bash
-[ "$(git rev-parse --git-dir)" != "$(git rev-parse --git-common-dir)" ]
+# 하위 디렉토리에서는 두 값이 절대 경로와 상대 경로로 섞여 나오므로 절대 경로로 맞춘다
+[ "$(git rev-parse --path-format=absolute --git-dir)" != "$(git rev-parse --path-format=absolute --git-common-dir)" ]
 ```
 
 ## 검사 절차
 
-1. **원본 체크아웃 경로 확인**: `git rev-parse --git-common-dir`의 부모 디렉토리.
+1. **원본 체크아웃 경로 확인**: `git rev-parse --path-format=absolute --git-common-dir`의 부모 디렉토리.
 2. **유실 위험 파일 수집**: 워크트리에만 존재하는 비추적(untracked) 또는 무시(ignored) 문서와 상태 파일을 찾는다. 대표 대상:
    - `.remember/` (개인 메모리와 세션 기록)
    - `docs/superpowers/` (설계 문서와 계획)

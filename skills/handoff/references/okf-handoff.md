@@ -16,7 +16,7 @@
 
 이번 세션에 완료된 작업 단위 중 `docs/history/`에 노드가 없는 것을 찾아 초안을 작성한다.
 
-- 파일명, frontmatter, 본문(Why→How→What)은 프로젝트의 히스토리 컨벤션을 따른다. 없으면 OKF authoring 스킬의 `type: History` 양식을 쓴다.
+- 파일명, frontmatter, 본문(Why→How→What)은 프로젝트의 히스토리 컨벤션을 따른다. 없으면 `claude-wiki`의 `wiki-authoring` 스킬이 정한 frontmatter에 `type: History`를 쓴다.
 - `timestamp`는 실제 시각을 조회해 기록한다: `date '+%Y-%m-%dT%H:%M:%S%z'`
 - 초안을 작성한 뒤 커밋한다 (완료 작업이 여럿이면 작업 단위로 분리).
 
